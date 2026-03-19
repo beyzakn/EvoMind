@@ -1,0 +1,24 @@
+# Python (ML Service - FastAPI) [cite: 22, 154]
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+
+# Rust (API Server - Axum) [cite: 22, 149]
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Angular (Frontend - Angular 17) [cite: 22, 163]
+node_modules/
+dist/
+.angular/
+tmp/
+out-of-memory.log
+
+# Databases & Security 
+*.log
+.DS_Store
+.vscode/
+.idea/
